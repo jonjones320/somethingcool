@@ -1,4 +1,41 @@
 /*style.css*/
+body {
+    display: flexbox;
+    flex-direction: column;
+    background-color: cadetblue;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    position: sticky;
+    justify-content:space-between;
+    align-items: center;
+    background-color: bisque;
+}
+
+.nav-container-header {
+    margin: 0px 15px;
+}
+
+.nav-container-buttons {
+    display: flexbox;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: 0px 15px;
+}
+
+.nav-btn {
+    margin: 0px 3px;
+}
+
+.nav-list {
+  list-style-type: none;
+  margin: 0px 20px;
+  padding: 0;
+}
+
 button{
     background-color: navy;
     color:white;
@@ -9,4 +46,14 @@ button{
 button:hover{
     cursor: pointer;
     opacity: 0.8;
+}
+
+.section-header {
+    
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex: 100%;
+    }
 }
