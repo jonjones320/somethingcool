@@ -3,40 +3,75 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-  <!-- displays site properly based on user's device -->
+    <!-- displays site properly based on user's device -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-    <title> JavaScript</title>
+    <title>Portfolio: Jonathan Jones</title>
     <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 </head>
 
 <body>
     <nav class="navbar">
-        <div class="nav-container-header">
-            <h1 class="header-1">Jonathan Jones</h1>
+        <div class="navbar-title">
+            <h1 class="header-1">The Portfolio of Jonathan Jones</h1>
         </div>
-        <div class="nav-container-buttons">
-            <!-- <a href="">
-                <button class="nav-btn"> Home </button>
-            </a> -->
-            <a href="#projects-container">
-                <button class="nav-btn"> Projects </button>
-            </a>
-            <a href="#experience-container">
-                <button class="nav-btn"> Experience </button>
-            </a>
-            <a href="#aboutme-container">
-                <button class="nav-btn"> About Me </button>
-            </a>
-            <a href="#contact-container">
-                <button class="nav-btn"> Contact </button>
-            </a>
+        <div class="navbar-menu">
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="navbar-menu-list">
+                <li><a href="#aboutme-container" class="nav-btn">
+                    Introduction
+                </a></li>
+                <li><a href="#experience-container" class="nav-btn">
+                    Experience
+                </a></li>
+                <li><a href="#projects-container" class="nav-btn">
+                    Projects
+                </a></li>
+                <li><a href="#contact-container" class="nav-btn">
+                    Contact
+                </a></li>
+            </ul>
         </div>
     </nav>
-    <!-- <div class="container">
-        <p>Welcome to my website with JavaScript.</p>
-        <button class="btn" id="btn-1">Add Paragraph</button>
-        <button class="btn" id="btn-2">Remove Paragraph</button>
-    </div> -->
+
+    <div class="section-container" id="aboutme-container">
+        <h2 class="section-header">Introduction</h2>
+        <div class="section-text">
+            <p>
+                Welcome to my portfolio. My name is Jonathan Jones and I am a software guy. 
+                Please make yourself at home and explore my <a href="#experience-container">experience section</a> 
+                to learn more about my qualifications and my <a href="#projects-container">projects section</a> 
+                to see what I have built!
+            </p>
+        </div>
+    </div>
+        <div class="section-container" id="experience-container">
+        <h2 class="section-header">Experience</h2>
+        <div class="section-text">
+            <div class="experience-list-container">
+                <span class="experience-list-subheader">Current</span>
+                <ul class="experience-list">
+                    <li class="experience-item">Computer Science student: 2nd year</li>
+                    <li class="experience-item">Software Intern at Agency Software: 6 months</li>
+                </ul>
+                <span class="experience-list-subheader">Previous</span>
+                <ul class="experience-list">
+                    <li class="experience-item">U.S. Army Squad Leader: 7 years</li>
+                    <li class="experience-item">Kaiser Aluminum Union Member: 3 years</li>
+                    <li class="experience-item">Software Engineering Bootcamp: through <a target="_blank" href="https://www.springboard.com/courses/software-engineering-career-track/">Springboard</a></li>
+                </ul>    
+                <span class="experience-list-subheader">Knowledge</span>
+                <ul class="experience-list">
+                    <li class="experience-item">C/C++, C#, .NET, Python, Java, Node.js, SQL</li>
+                    <li class="experience-item">Coding with AI since 2023 (my, how far it's come!)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
     <div class="section-container" id="projects-container">
         <h2 class="section-header">Projects</h2>
         <p>
@@ -53,48 +88,12 @@
         <br>
         <br>
     </div>
-    <div class="section-container" id="experience-container">
-        <h2 class="section-header">Experience</h2>
-        <p>
-
-        </p>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-    </div>
-    <div class="section-container" id="aboutme-container">
-        <h2 class="section-header">About Me</h2>
-        <p>
-            
-        </p>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-    </div>
     <div class="section-container" id="contact-container">
         <h2 class="section-header">Contact</h2>
         <p>
- 
+            Email: jonathanjones.lend911@passmail.com
         </p>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
     </div>
+
     <script src="js/buttonScript.js"></script>
 </body>
