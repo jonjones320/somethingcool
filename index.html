@@ -3,17 +3,119 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-  <!-- displays site properly based on user's device -->
+    <!-- displays site properly based on user's device -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-    <title> JavaScript</title>
+    <title>Portfolio: Jonathan Jones</title>
     <link rel="stylesheet" href="CSS/style.css">
 </head>
 
 <body>
-    <h1>  JavaScript Tutorial</h1>
-    <p >Welcome to my website with JavaScript.</p>
-    <button class="my-btn" id="btn-1">Add Paragraph</button>
-    <button class="my-btn" id="btn-2">Remove Paragraph</button>
-    <div class="container"></div>
+    <nav class="navbar">
+        <div class="navbar-title">
+            <h1 class="header-1">The Portfolio of Jonathan Jones</h1>
+        </div>
+        <div class="navbar-menu">
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="navbar-menu-list">
+                <li><a href="#aboutme-container" class="nav-btn">
+                    Introduction
+                </a></li>
+                <li><a href="#experience-container" class="nav-btn">
+                    Experience
+                </a></li>
+                <li><a href="#projects-container" class="nav-btn">
+                    Projects
+                </a></li>
+                <li><a href="#contact-container" class="nav-btn">
+                    Contact
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="section-container" id="aboutme-container">
+        <h2 class="section-header">Introduction</h2>
+        <div class="section-text">
+            <p>Welcome to my portfolio. My name is Jonathan Jones and I am a software guy.</p>
+            <p>
+                Please make yourself at home and explore my <a href="#experience-container">experience section</a> 
+                to learn more about my qualifications and my <a href="#projects-container">projects section</a> 
+                to see what I have built!
+            </p>
+        </div>
+    </div>
+        <div class="section-container" id="experience-container">
+        <h2 class="section-header">Experience</h2>
+        <div class="section-text">
+            <div class="experience-list-container">
+                <span class="experience-list-subheader">Current</span>
+                <ul class="experience-list">
+                    <li class="experience-item">Computer Science student: 2nd year</li>
+                    <li class="experience-item">Software Intern at Agency Software: 6 months</li>
+                </ul>
+                <span class="experience-list-subheader">Previous</span>
+                <ul class="experience-list">
+                    <li class="experience-item">U.S. Army Squad Leader: 7 years</li>
+                    <li class="experience-item">Kaiser Aluminum Union Member: 3 years</li>
+                    <li class="experience-item">Software Engineering Bootcamp: through <a target="_blank" href="https://www.springboard.com/courses/software-engineering-career-track/">Springboard</a></li>
+                </ul>    
+                <span class="experience-list-subheader">Knowledge</span>
+                <ul class="experience-list">
+                    <li class="experience-item">C/C++, C#, .NET, Python, Java, Node.js, SQL</li>
+                    <li class="experience-item">Coding with AI since 2023 (my, how far it's come!)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+        <div class="section-container" id="projects-container">
+            <h2 class="section-header">Projects</h2>
+            <div class="section-text">
+                <ul class="projects-list">
+                    <li class="project-item">
+                        <a target="_blank" href="">Agency2Go - Reports</a>
+                        <p class="project-description">A report generating module that allows customers to query the RDS-hosted database, build custom reports, and view, adjust, or export the reports. </p> 
+                        <p class="project-description">Built into the Agency2Go web app using .NET (C#), EF Core, Blazor, SQL Server, and some PdfSharp.</p>
+                    </li>
+                    <li class="project-item">
+                        <a target="_blank" href="https://github.com/jonjones320/Ranner">Ranner</a>
+                        <img src="/media/images/Ranner-Flight-Offers.png">
+                        <p class="project-description">A trip-planning web app that uses React.js, Node.js, Express, and PSQL to allow the user to create/login/modify an account, and plan a trip using flight data from <a href="https://developers.amadeus.com/">Amadeus Flight API</a></p>
+                    </li>
+                    <li class="project-item">
+                        <a target="_blank" href="https://github.com/Pethomps/DuckHunting">Duck Hunt</a>
+                        <img src="/media/images/DuckHuntGIF.gif">
+                        <p class="project-description">A collaborative C++ project.</p>
+                    </li>
+                    <li class="project-item">
+                        <a target="_blank" href="https://github.com/jonjones320/Capstone-1">Launch Tracker</a>
+                        <img src="/media/images/launchTrackerHome.png">
+                        <p class="project-description">A web app for exploring rocket launches from around the world. Server hosted by Render; Local database; Account creation/authentication; Profile features.</p>
+                    </li>
+                    <li class="project-item">
+                        <a target="_blank" href="https://github.com/jonjones320/SpaceCruise">SpaceCruise</a>
+                        <img src="/media/images/spacecruise-gif.gif">
+                        <p class="project-description">A space shooter written in LC-3 Assembly.</p>
+                    </li>
+                    <li class="project-item">
+                        <a target="_blank" href="">Old MacDonald</a>
+                        <img src="/media/images/oldmacdonald_tp.png">
+                        <p class="project-description">A cryptocurrency trading automation that used AWS to mediate between a websocket alert service and an exchange's API to scale leveraged trade positions</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    <div class="section-container" id="contact-container">
+        <h2 class="section-header">Contact</h2>
+        <div class="section-text">
+            <p>
+                Email: <a href="mailto:jonathanjones.lend911@passmail.com">jonathanjones.lend911@passmail.com</a>
+            </p>
+        </div>
+    </div>
+
     <script src="js/buttonScript.js"></script>
 </body>

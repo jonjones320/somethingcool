@@ -1,12 +1,217 @@
 /*style.css*/
-button{
-    background-color: navy;
-    color:white;
-    height: 30px;
+
+/**************************************************************************/
+/****************************** Global ************************************/
+/**************************************************************************/
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 0.5rem;
+    background-color: #515a47;
+}
+
+/**************************************************************************/
+/****************************** Navbar ************************************/
+/**************************************************************************/
+.navbar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    position: relative;
+    background: #7a4419;
+    border-style: solid;
+    border-color: #400406;
+    border-radius: 5px;
+    margin: 1rem;
+    padding: 1rem;
+}
+
+.navbar-title {
+    display: flex;
+    justify-content: center;
+    margin: 0 2rem 0 2rem;
+    font-size: 1.4rem;
+    color: #d7be82;
+}
+.navbar-menu {
+    display: flex;
+    align-items: center;
+    justify-self: start;
+    margin: 0 2rem 0 2rem;
+}
+
+.navbar-menu-list {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+.nav-btn {
+    color: #d7be82;
+    text-decoration: none;
+    transition: color 0.3s;
+    background: #400406;
+    padding: 10px;
+    border-radius: 5px;
+}
+.nav-btn:hover {
+    color: #f4ebd5;
+    background: #250203;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    position: relative;
+    z-index: 999;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+}
+.bar {
+    width: 25px;
+    height: 3px;
+    background: #400406;
+    border-radius: 2px;
+    transition: transform 0.3s, opacity 0.3s;
+}
+.hamburger.active .bar:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+.hamburger.active .bar:nth-child(2) {
+    opacity:0;
+}
+.hamburger.active .bar:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+/* Mobile */
+@media (max-width: 800px) {
+    .hamburger {
+        display: flex;
+    }
+    .navbar-menu-list {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        position: fixed;
+        top: 3rem;
+        padding: 0;
+        right: -100%;
+        width: 50%;
+        height: 50vh;
+        gap: 2rem;
+        background: #755c1b;
+        border-style: solid;
+        border-color: #400406;
+        border-radius: 5px;
+        transition: right 0.3s ease;
+    }
+    
+    .navbar-menu-list.active {
+        right: 0;
+    }
+    
+    .nav-btn {
+        font-size: 1.5rem;
+    }
+}
+
+/**************************************************************************/
+/****************************** Content ***********************************/
+/**************************************************************************/
+
+.section-container {
+    margin: 1rem;
+    padding: 1rem;
+    border-style: dashed;
+    border-color: #400406;
+    border-radius: 10px;
+    background: #7a4419
+}
+
+.section-header {
+    color: #d7be82;
+    background-color: #400406;
+    padding: 0.5rem 1rem 0.5rem 1rem;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.section-text {
+    color: #d7be82;
+    padding: 0rem 1rem;
+}
+
+.section-text a {
+    color: #d7be82;
+    /* text-decoration: none; */
+}
+
+.experience-list-subheader {
+    color: #d7be82;
+    background: #400406;
+    padding: 0.25rem;
     border-radius: 5px;
 }
 
-button:hover{
-    cursor: pointer;
-    opacity: 0.8;
+.experience-item {
+    list-style-type: circle;
+    padding: 5px;
+}
+
+/**************************************************************************/
+/*********************** Content: Projects Cards **************************/
+/**************************************************************************/
+
+.projects-list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    gap: 1rem;
+}
+
+.project-item {
+    position: relative;      
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem;
+    background: #400406;
+    border-radius: 8px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.project-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.35);
+}
+
+.project-title {
+    color: #d7be82;
+    font-weight: bold;
+    font-size: 1.1rem;
+    text-decoration: none;
+}
+
+.project-title::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
+.project-description {
+    margin: 0;
+    color: #f4ebd5;
+    font-size: 0.95rem;
 }
