@@ -7,7 +7,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
     <title>Portfolio: Jonathan Jones</title>
     <link rel="stylesheet" href="CSS/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 </head>
 
 <body>
@@ -41,8 +40,8 @@
     <div class="section-container" id="aboutme-container">
         <h2 class="section-header">Introduction</h2>
         <div class="section-text">
+            <p>Welcome to my portfolio. My name is Jonathan Jones and I am a software guy.</p>
             <p>
-                Welcome to my portfolio. My name is Jonathan Jones and I am a software guy. 
                 Please make yourself at home and explore my <a href="#experience-container">experience section</a> 
                 to learn more about my qualifications and my <a href="#projects-container">projects section</a> 
                 to see what I have built!
@@ -72,27 +71,50 @@
             </div>
         </div>
     </div>
-    <div class="section-container" id="projects-container">
-        <h2 class="section-header">Projects</h2>
-        <p>
-
-        </p>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-    </div>
+        <div class="section-container" id="projects-container">
+            <h2 class="section-header">Projects</h2>
+            <div class="section-text">
+                <ul class="projects-list">
+                    <li class="project-item">
+                        <a target="_blank" href="">Agency2Go - Reports</a>
+                        <p class="project-description">A report generating module that allows customers to query the RDS-hosted database, build custom reports, and view, adjust, or export the reports. </p> 
+                        <p class="project-description">Built into the Agency2Go web app using .NET (C#), EF Core, Blazor, SQL Server, and some PdfSharp.</p>
+                    </li>
+                    <li class="project-item">
+                        <a target="_blank" href="https://github.com/jonjones320/Ranner">Ranner</a>
+                        <img src="/media/images/Ranner-Flight-Offers.png">
+                        <p class="project-description">A trip-planning web app that uses React.js, Node.js, Express, and PSQL to allow the user to create/login/modify an account, and plan a trip using flight data from <a href="https://developers.amadeus.com/">Amadeus Flight API</a></p>
+                    </li>
+                    <li class="project-item">
+                        <a target="_blank" href="https://github.com/Pethomps/DuckHunting">Duck Hunt</a>
+                        <img src="/media/images/DuckHuntGIF.gif">
+                        <p class="project-description">A collaborative C++ project.</p>
+                    </li>
+                    <li class="project-item">
+                        <a target="_blank" href="https://github.com/jonjones320/Capstone-1">Launch Tracker</a>
+                        <img src="/media/images/launchTrackerHome.png">
+                        <p class="project-description">A web app for exploring rocket launches from around the world. Server hosted by Render; Local database; Account creation/authentication; Profile features.</p>
+                    </li>
+                    <li class="project-item">
+                        <a target="_blank" href="https://github.com/jonjones320/SpaceCruise">SpaceCruise</a>
+                        <img src="/media/images/spacecruise-gif.gif">
+                        <p class="project-description">A space shooter written in LC-3 Assembly.</p>
+                    </li>
+                    <li class="project-item">
+                        <a target="_blank" href="">Old MacDonald</a>
+                        <img src="/media/images/oldmacdonald_tp.png">
+                        <p class="project-description">A cryptocurrency trading automation that used AWS to mediate between a websocket alert service and an exchange's API to scale leveraged trade positions</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
     <div class="section-container" id="contact-container">
         <h2 class="section-header">Contact</h2>
-        <p>
-            Email: jonathanjones.lend911@passmail.com
-        </p>
+        <div class="section-text">
+            <p>
+                Email: <a href="mailto:jonathanjones.lend911@passmail.com">jonathanjones.lend911@passmail.com</a>
+            </p>
+        </div>
     </div>
 
     <script src="js/buttonScript.js"></script>

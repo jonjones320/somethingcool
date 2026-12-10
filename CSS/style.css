@@ -11,6 +11,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
+    box-sizing: border-box;
     padding: 0.5rem;
     background-color: #515a47;
 }
@@ -72,7 +73,6 @@ body {
     cursor: pointer;
     position: relative;
     z-index: 999;
-    columns: #400406;
     padding: 14px 16px;
     text-decoration: none;
     font-size: 17px;
@@ -111,6 +111,9 @@ body {
         height: 50vh;
         gap: 2rem;
         background: #755c1b;
+        border-style: solid;
+        border-color: #400406;
+        border-radius: 5px;
         transition: right 0.3s ease;
     }
     
@@ -164,4 +167,51 @@ body {
 .experience-item {
     list-style-type: circle;
     padding: 5px;
+}
+
+/**************************************************************************/
+/*********************** Content: Projects Cards **************************/
+/**************************************************************************/
+
+.projects-list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    gap: 1rem;
+}
+
+.project-item {
+    position: relative;      
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem;
+    background: #400406;
+    border-radius: 8px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.project-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.35);
+}
+
+.project-title {
+    color: #d7be82;
+    font-weight: bold;
+    font-size: 1.1rem;
+    text-decoration: none;
+}
+
+.project-title::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
+.project-description {
+    margin: 0;
+    color: #f4ebd5;
+    font-size: 0.95rem;
 }
